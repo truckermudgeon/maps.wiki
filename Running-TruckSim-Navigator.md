@@ -148,17 +148,17 @@ To build a version of `clis/navigator` that connects to your own `apis/navigatio
    ```ts
    export const NODE_ENV = process.env.NODE_ENV ?? 'development';
    export const apiUrl =
-   NODE_ENV === 'development'
-   ? 'ws://localhost:62840/telemetry'
-   : 'wss://api.example.com/telemetry';  // edit this
+     NODE_ENV === 'development'
+       ? 'ws://localhost:62840/telemetry'
+       : 'wss://api.example.com/telemetry';  // edit this
    export const healthUrl =
-   NODE_ENV === 'development'
-   ? 'http://localhost:62840/health'
-   : 'https://api.example.com/health';   // and this
+     NODE_ENV === 'development'
+       ? 'http://localhost:62840/health'
+       : 'https://api.example.com/health';   // and this
    export const navigatorUrl =
-   NODE_ENV === 'development'
-   ? 'http://localhost:5173'
-   : 'https://navigator.example.com';    // and also this.
+     NODE_ENV === 'development'
+       ? 'http://localhost:5173'
+       : 'https://navigator.example.com';    // and also this.
    ```
 3. Run `npm run build -w packages/clis/navigator '--' --outfile out/trucksim-navigator` to build the client executable
    `trucksim-navigator` in the `out/` subdirectory.
