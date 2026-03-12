@@ -169,6 +169,6 @@ Alternatively, instead of doing Step 3, you can run the client in production mod
 running the command:
 
 ```shell
-NODE_ENV=production npx telemetry-client
+NODE_ENV=production npx navigator-client
 ```
 
