@@ -1,5 +1,5 @@
 The quickest way to use TruckSim Navigator is to:
-https://github.com/truckermudgeon/maps
+
 1. install the [`scs-sdk-plugin`](https://github.com/truckermudgeon/scs-sdk-plugin) for ATS
 2. download the [official TruckSim Navigator telemetry client](https://github.com/truckermudgeon/maps/releases)
 3. run the client and visit the URL that it prints out
