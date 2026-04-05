@@ -1,3 +1,5 @@
+### 0. Install the telemetry plugin
+
 If you haven't already, first make sure you've installed the telemetry plugin for ATS (directions [here](https://github.com/truckermudgeon/maps/wiki/Installing-the-telemetry-plugin-on-macOS)).
 
 ### 1. Download the macOS client
